@@ -1,0 +1,16 @@
+.connection-info {
+    background-color: black;
+    color: white;
+    width: 267px;
+    height: 92px;
+}
+
+.connection-info_text {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.connection-info_mail {
+    font-size: 10px;
+    font-weight: 400;
+}

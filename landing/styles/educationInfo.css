@@ -1,0 +1,104 @@
+.education-info{
+    width: 268px;
+    grid-column: 1;
+    grid-row: 1 / span 2;
+}
+
+.education-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    width: 252px;
+    gap: 12px;
+}
+
+.education-info_list {
+    width: 116px;
+}
+
+.education-info_list-2 {
+    width: 116px;
+}
+
+.education-info_list-3 {
+    width: 116px;
+}
+
+.education-info_list-item {
+    width: 100%;
+    padding: 8px;
+    border-radius: 10px;
+    background: #fff;
+    box-sizing: border-box;
+    color: #000;
+}
+
+.education-info_list-item.selected {
+    color: #fff;
+    background: #28D979;
+}
+
+.education-info_header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.education-info_date {
+    font-size: 10px;
+    line-height: 150%;
+    font-weight: 500;
+}
+
+.education-info_date-2 {
+    line-height: 155%;
+    font-size: 8px;
+    padding: 2px 6px;
+    border-radius: 59px;
+}
+
+.education-info_content {
+    display: flex;
+    flex-direction: column;
+}
+
+.education-info_area {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.education-info_area-specialty {
+    font-size: 10px;
+    line-height: 150%;
+    font-weight: 500;
+}
+
+.education-info_area-bottom {
+    color: #149063;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+}
+
+.education-info_list
+.education-info_area-bottom {
+    color: #fff;
+}
+
+.education-info_area > span {
+    display: inline-block;
+}
+
+.education-info_area-name {
+    font-size: 8px;
+    line-height: 150%;
+}
+
+.education-info_university {
+    margin: 0;
+}
+
+.education-info_university-name {
+    font-size: 8px;
+    line-height: 150%;
+}
+

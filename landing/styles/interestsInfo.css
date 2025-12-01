@@ -1,0 +1,25 @@
+.interests-info {
+    display: flex;
+    flex-direction: column;
+    width: 267px;
+    height: 177px;
+}
+
+.interests-info_list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.interests-info_list-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border-radius: 40px;
+    padding: 4px 10px;
+    font-size: 10px;
+    font-weight: 400;
+    color: #000;
+    flex-shrink: 0;
+}
